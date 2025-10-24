@@ -1,0 +1,14 @@
+# Ignore the large Vosk model folder
+models/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore virtual environment folders (e.g., "venv")
+venv/
+*.env
+
+# Ignore OS-specific files
+.DS_Store
+Thumbs.db
